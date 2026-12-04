@@ -19,7 +19,7 @@ concepts first, then code.
 ## Tutorial contents
 | Part | Topic | Status |
 |---|---|---|
-| [Part 1](./langgraph-tutorial-part1.md) | Why LangGraph exists, State & reducers | ✅ Available |
+| [Part 1](./part-01-why-langgraph) | Why LangGraph exists, State & reducers | ✅ Available |
 | Part 2 | Nodes & edges in depth | 🚧 Coming soon |
 | Part 3 | Your first graph in code | 🚧 Coming soon |
 | Part 4 | Tools and the agent loop | 🚧 Coming soon |
