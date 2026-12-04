@@ -109,6 +109,6 @@ Append    →    messages = [user: "Where's my refund?",
 
 ## Up next
 
-**Part 2: Nodes & edges in depth** — normal vs. conditional edges, `START` and `END`, and how routing decisions actually get made.
+**[Part 2: Nodes & edges in depth →](../part-02-nodes-and-edges/)** — normal vs. conditional edges, `START` and `END`, and how routing decisions actually get made.
 
 ⬅️ [Back to main README](../README.md)

@@ -108,6 +108,6 @@ With **overwrite**, the two parallel nodes would fight over the same field — o
 
 ## Up next
 
-**Part 3: Your first graph in code** — turning the support assistant into a real, runnable LangGraph.
+**[Part 3: State and Nodes in Code →](../part-03-state-and-nodes/)** — writing the support assistant's state and nodes in Python.
 
 ⬅️ [Back to main README](../README.md)
