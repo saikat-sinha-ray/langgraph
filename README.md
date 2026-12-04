@@ -1,42 +1,77 @@
 # LangGraph from Scratch
 
-A beginner-friendly, step-by-step tutorial for learning LangGraph —
-concepts first, then code.
+A beginner-friendly, step-by-step tutorial for learning LangGraph: concepts first, then code.
+No prior LangGraph knowledge needed.
+
+---
 
 ## Who this is for
-- Developers who have never used LangGraph
-- Anyone who wants to understand *how* AI agents work, not just copy code
-- Basic Python knowledge helps for the later (coding) steps
 
-## What you'll learn
-- How an AI agent loop works (decide → act → observe → repeat)
-- LangGraph's three building blocks: State, Nodes, Edges
-- Reducers: how state updates are merged
-- Building your first graph in code
-- Tools, memory, checkpointing, and human-in-the-loop
-- Multi-agent graphs
+- Developers who have never used LangGraph
+- Anyone curious about how AI agents actually work under the hood
+- Basic Python knowledge helps from Part 3 onward
 
 ## Tutorial contents
-| Part | Topic | Status |
-|---|---|---|
-| [Part 1](./part-01-why-langgraph) | Why LangGraph exists, State & reducers | ✅ Available |
-| Part 2 | Nodes & edges in depth | 🚧 Coming soon |
-| Part 3 | Your first graph in code | 🚧 Coming soon |
-| Part 4 | Tools and the agent loop | 🚧 Coming soon |
-| Part 5 | Memory & checkpointing | 🚧 Coming soon |
-| Part 6 | Multi-agent graphs | 🚧 Coming soon |
+
+| Part | Topic | What you'll learn | Status |
+|---|---|---|---|
+| [Part 1](./part-01-why-langgraph/) | Why LangGraph exists, State & reducers | The agent loop, state/nodes/edges, overwrite vs. append | ✅ Available |
+| [Part 2](./part-02-nodes-and-edges/) | Nodes & edges in depth | `START`/`END`, routers, loops, parallel branches | ✅ Available |
+| [Part 3](./part-03-first-graph/) | Your first graph in code | `StateGraph`, `compile`, `invoke`, `stream` (runnable, no API key) | ✅ Available |
+| Part 4 | Tools and the agent loop | Real LLM + tool calling | 🚧 Coming soon |
+| Part 5 | Memory & checkpointing | Pause, resume, human-in-the-loop | 🚧 Coming soon |
+| Part 6 | Multi-agent graphs | Agents handing work to each other | 🚧 Coming soon |
+
+## Key concepts at a glance
+
+| Concept | One-line explanation |
+|---|---|
+| **Agent loop** | The LLM decides, acts with a tool, sees the result, and decides again |
+| **Graph** | The agent loop drawn as explicit boxes and arrows instead of hidden `if/else` logic |
+| **State** | A shared dictionary every node reads from and writes to |
+| **Node** | A plain Python function: one unit of work |
+| **Edge** | Defines what runs next |
+| **Conditional edge** | Picks the next node based on what's in the state |
+| **Router** | The function behind a conditional edge: reads state, returns the next node's name |
+| **Reducer** | The merge rule for a state field: **overwrite** (current value) or **append** (history) |
+
+## Running example
+
+The whole series uses one example: a **customer-support assistant** that reads a ticket, classifies it (refund, technical, or general), routes it to the right handler, and then either replies or escalates to a human.
+
+```mermaid
+graph LR
+    START([START]) --> classify_ticket
+    classify_ticket -.-> handle_refund
+    classify_ticket -.-> handle_technical
+    classify_ticket -.-> answer_general
+    handle_refund -.-> escalate
+    handle_technical -.-> escalate
+    answer_general -.-> escalate
+    handle_refund -.-> END([END])
+    handle_technical -.-> END
+    answer_general -.-> END
+    escalate --> END
+```
 
 ## How to use this tutorial
-1. Read the parts in order — each builds on the previous one.
-2. Do the ✏️ exercises before opening the answers.
-3. From Part 3 onward, run the code examples yourself.
 
-## Prerequisites (for coding parts)
-- Python 3.10+
-- An API key for an LLM provider (or a local model)
+1. Read the parts in order. Each one builds on the previous.
+2. Try each ✏️ exercise before opening the answers.
+3. From Part 3 onward, run the code yourself:
+
+```bash
+pip install -U langgraph      # requires Python 3.10+
+cd part-03-first-graph
+python support_graph.py
+```
+
+---
 
 ## Contributing
+
 Found a mistake or have a suggestion? Open an issue or a pull request.
 
 ## License
+
 MIT
