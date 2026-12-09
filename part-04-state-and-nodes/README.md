@@ -1,6 +1,6 @@
-# Part 3: State and Nodes in Code
+# Part 4: State and Nodes in Code
 
-Time to write some Python. This part covers just two things: the **state** and the **nodes**. We'll connect them into a graph in Part 4.
+In [Part 3](../part-03-hello-graph/) our state had a single field. Real graphs need more. This part covers a bigger **state** (several fields, plus one that appends) and the **nodes** that use it, for the customer-support assistant. We'll connect them into a graph in Part 5.
 
 📄 **Code for this part:** [`nodes_demo.py`](./nodes_demo.py)
 
@@ -85,7 +85,7 @@ handle_refund returned:   {'reply': "We've received your refund request...", 'ne
 append reducer: ['classified as refund', 'drafted refund reply']
 ```
 
-Each node returned a small piece. Merging those pieces into the state is the graph's job, which is coming in Part 4.
+Each node returned a small piece. Merging those pieces into the state is the graph's job, which is coming in Part 5.
 
 ---
 
@@ -116,6 +116,6 @@ def handle_technical(state: SupportState) -> dict:
 
 ## Up next
 
-**[Part 4: Build and Run Your First Graph →](../part-04-build-and-run/)** Connect the nodes with edges and run the whole thing.
+**[Part 5: Build and Run Your First Graph →](../part-05-build-and-run/)** Connect the nodes with edges and run the whole thing.
 
 ⬅️ [Back to main README](../README.md)

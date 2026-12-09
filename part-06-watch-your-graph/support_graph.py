@@ -1,5 +1,5 @@
 """
-Part 4: Build and run your first LangGraph, a customer-support assistant.
+Part 5: Build and run your first LangGraph, a customer-support assistant.
 
 No LLM or API key needed: the "classifier" is simple keyword matching.
 
@@ -15,7 +15,7 @@ from langgraph.graph import END, START, StateGraph
 
 
 # ---------------------------------------------------------------------------
-# State (from Part 3)
+# State (from Part 4)
 # ---------------------------------------------------------------------------
 class SupportState(TypedDict):
     ticket: str                                        # overwrite (default)
@@ -26,7 +26,7 @@ class SupportState(TypedDict):
 
 
 # ---------------------------------------------------------------------------
-# Nodes (from Part 3): read state, return ONLY what changed
+# Nodes (from Part 4): read state, return ONLY what changed
 # ---------------------------------------------------------------------------
 def classify_ticket(state: SupportState) -> dict:
     text = state["ticket"].lower()

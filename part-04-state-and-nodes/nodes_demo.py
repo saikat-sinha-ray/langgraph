@@ -1,8 +1,8 @@
 """
-Part 3: State and nodes in code.
+Part 4: State and nodes in code.
 
 Nodes are plain Python functions, so we can call them directly,
-no graph needed yet. We'll wire them into a graph in Part 4.
+no graph needed yet. We'll wire them into a graph in Part 5.
 
 Run:
     pip install -U langgraph

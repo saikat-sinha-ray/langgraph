@@ -9,7 +9,7 @@ No prior LangGraph knowledge needed.
 
 - Developers who have never used LangGraph
 - Anyone curious about how AI agents actually work under the hood
-- Basic Python knowledge helps from Part 3 onward
+- Basic Python knowledge helps from Part 3 onward (functions and dictionaries are enough)
 
 ## Tutorial contents
 
@@ -17,12 +17,13 @@ No prior LangGraph knowledge needed.
 |---|---|---|---|
 | [Part 1](./part-01-why-langgraph/) | Why LangGraph exists, State & reducers | The agent loop, state/nodes/edges, overwrite vs. append | ✅ Available |
 | [Part 2](./part-02-nodes-and-edges/) | Nodes & edges in depth | `START`/`END`, routers, loops, parallel branches | ✅ Available |
-| [Part 3](./part-03-state-and-nodes/) | State and nodes in code | `TypedDict` state, reducers in code, nodes as plain functions | ✅ Available |
-| [Part 4](./part-04-build-and-run/) | Build and run your first graph | Routers, `StateGraph`, `compile`, `invoke` | ✅ Available |
-| [Part 5](./part-05-watch-your-graph/) | Watch your graph run | `stream` step by step, draw your graph | ✅ Available |
-| Part 6 | Tools and the agent loop | Real LLM + tool calling | 🚧 Coming soon |
-| Part 7 | Memory & checkpointing | Pause, resume, human-in-the-loop | 🚧 Coming soon |
-| Part 8 | Multi-agent graphs | Agents handing work to each other | 🚧 Coming soon |
+| [Part 3](./part-03-hello-graph/) | Hello, Graph! | Your first graph: one node, then two. Runnable, no API key | ✅ Available |
+| [Part 4](./part-04-state-and-nodes/) | State and nodes in code | Several fields, reducers in code, the support assistant's nodes | ✅ Available |
+| [Part 5](./part-05-build-and-run/) | Build and run the support graph | Routers, conditional edges, `compile`, `invoke` | ✅ Available |
+| [Part 6](./part-06-watch-your-graph/) | Watch your graph run | `stream` step by step, draw your graph | ✅ Available |
+| Part 7 | Tools and the agent loop | Real LLM + tool calling | 🚧 Coming soon |
+| Part 8 | Memory & checkpointing | Pause, resume, human-in-the-loop | 🚧 Coming soon |
+| Part 9 | Multi-agent graphs | Agents handing work to each other | 🚧 Coming soon |
 
 ## Key concepts at a glance
 
@@ -60,12 +61,12 @@ graph LR
 
 1. Read the parts in order. Each one builds on the previous.
 2. Try each ✏️ exercise before opening the answers.
-3. From Part 3 onward, run the code yourself:
+3. From Part 3 onward, run the code yourself (start with the tiny graph in Part 3):
 
 ```bash
 pip install -U langgraph      # requires Python 3.10+
-cd part-04-build-and-run
-python support_graph.py
+cd part-03-hello-graph
+python hello_graph_1.py
 ```
 
 ---

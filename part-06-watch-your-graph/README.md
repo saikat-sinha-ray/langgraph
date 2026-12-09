@@ -1,8 +1,8 @@
-# Part 5: Watch Your Graph Run
+# Part 6: Watch Your Graph Run
 
-In [Part 4](../part-04-build-and-run/), `invoke()` gave us only the final result. In this part you'll see **each step as it happens**, which is the easiest way to understand and debug a graph.
+In [Part 5](../part-05-build-and-run/), `invoke()` gave us only the final result. In this part you'll see **each step as it happens**, which is the easiest way to understand and debug a graph.
 
-📄 **Code for this part:** [`watch_graph.py`](./watch_graph.py). It uses the same graph from Part 4, which is copied here as `support_graph.py`.
+📄 **Code for this part:** [`watch_graph.py`](./watch_graph.py). It uses the same graph from Part 5, which is copied here as `support_graph.py`.
 
 ---
 
@@ -79,6 +79,6 @@ The router `route_by_category` needs **no change**, because it just returns what
 
 ## Up next
 
-**Part 6: Tools and the agent loop.** We replace keyword matching with a real LLM and give it tools to call.
+**Part 7: Tools and the agent loop.** We replace keyword matching with a real LLM and give it tools to call.
 
 ⬅️ [Back to main README](../README.md)

@@ -1,7 +1,7 @@
 """
-Part 5: Watch your graph run, step by step, and draw it.
+Part 6: Watch your graph run, step by step, and draw it.
 
-Uses the same graph as Part 4 (copied into this folder as support_graph.py).
+Uses the same graph as Part 5 (copied into this folder as support_graph.py).
 
 Run:
     pip install -U langgraph

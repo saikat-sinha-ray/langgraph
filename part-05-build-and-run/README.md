@@ -1,6 +1,6 @@
-# Part 4: Build and Run Your First Graph
+# Part 5: Build and Run Your First Graph
 
-In [Part 3](../part-03-state-and-nodes/) we wrote the state and the nodes. Now we connect them into a graph and run it.
+In [Part 4](../part-04-state-and-nodes/) we wrote the state and the nodes. Now we connect them into a graph and run it.
 
 📄 **Full code:** [`support_graph.py`](./support_graph.py)
 
@@ -149,6 +149,6 @@ Look at `actions_taken`: three different nodes each added one item, and none of 
 
 ## Up next
 
-**[Part 5: Watch Your Graph Run →](../part-05-watch-your-graph/)** See each step as it happens, and draw your graph automatically.
+**[Part 6: Watch Your Graph Run →](../part-06-watch-your-graph/)** See each step as it happens, and draw your graph automatically.
 
 ⬅️ [Back to main README](../README.md)
