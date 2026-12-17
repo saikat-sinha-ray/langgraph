@@ -40,3 +40,21 @@ OPENAI_API_KEY=your-api-key
 ```
 
 Keep `.env` out of Git so your API key isn’t committed.
+
+## 6. Test the environment and API key
+
+Add the following code to your `main.py` file created in the project directory and run the file.
+
+```python
+from dotenv import load_dotenv
+import os
+load_dotenv()
+def main():
+    print("Hello from building-agents!")
+    print(os.environ.get("OPENAI_API_KEY"))
+
+
+if __name__ == "__main__":
+    main()
+```
+It should print `Hello from building-agents!` and the OpenAI API key.
